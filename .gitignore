@@ -1,0 +1,12 @@
+# Drafts & Local Notes
+Documentación.txt
+Documentacion.txt
+Lo aprendido.txt
+
+# OS and Editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.vscode/
+.idea/
